@@ -1,7 +1,9 @@
-const CACHE_NAME = 'taisu-cache-v1';
+const CACHE_NAME = 'taisu-cache-v2';
 const URLS_TO_CACHE = [
   './',
   './index.html'
+  './icon-192.png'
+  './icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {

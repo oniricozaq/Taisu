@@ -196,12 +196,11 @@ self.addEventListener('fetch', e => {
   );
 });
 `;
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    const blobUrl = URL.createObjectURL(new Blob([SW_CODE], { type: 'text/javascript' }));
-    navigator.serviceWorker.register(blobUrl).catch(() => {});
-  });
-}
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js');
+    });
+  }
 </script>
 <meta name="theme-color" content="#05060d">
 <meta name="mobile-web-app-capable" content="yes">

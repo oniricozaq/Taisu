@@ -1,8 +1,8 @@
 const CACHE_NAME = 'taisu-cache-v2';
 const URLS_TO_CACHE = [
   './',
-  './index.html'
-  './icon-192.png'
+  './index.html',
+  './icon-192.png',
   './icon-512.png'
 ];
 
